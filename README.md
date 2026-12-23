@@ -19,6 +19,8 @@
 
 # Swift крок за кроком
 
+**Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
+
 Україномовний практичний курс **Swift 6 і розробки для Apple-платформ**. Маршрут побудований так, щоб ти міг почати на Windows, а після придбання MacBook перейти до Xcode та створення нативного застосунку.
 
 ## Мета
@@ -138,5 +140,9 @@ swift test
 - [SwiftUI documentation](https://developer.apple.com/documentation/swiftui)
 
 ## Ліцензія
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Ліцензію ще не обрано. До її додавання не вважайте матеріали автоматично ліцензованими для повторного використання.
