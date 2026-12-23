@@ -145,4 +145,6 @@ swift test
 
 **Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
+Виправлення історичної помилкової атрибуції та правило проти машинних авторів і співавторів: [AUTHORSHIP-CORRECTION.md](AUTHORSHIP-CORRECTION.md).
+
 Ліцензію ще не обрано. До її додавання не вважайте матеріали автоматично ліцензованими для повторного використання.
