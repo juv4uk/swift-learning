@@ -120,7 +120,7 @@ object SwiftLabInterpreter {
     private fun evaluateValue(expression: String, environment: Map<String, SwiftLabValue>): SwiftLabValue {
         val value = expression.trim()
         if (value.startsWith("\"") && value.endsWith("\"")) {
-            val text = value.substring(1, value.length - 1).replace(Regex("\\\\((\\w+)\\)")) { match ->
+            val text = value.substring(1, value.length - 1).replace(Regex("\\\\\\((\\w+)\\)")) { match ->
                 asText(environment[match.groupValues[1]] ?: fail("Змінну '${match.groupValues[1]}' не знайдено."))
             }
             return SwiftLabValue.Text(text)
