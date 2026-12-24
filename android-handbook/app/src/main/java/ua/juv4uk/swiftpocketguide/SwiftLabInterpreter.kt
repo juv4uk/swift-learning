@@ -7,7 +7,7 @@ package ua.juv4uk.swiftpocketguide
 sealed class SwiftLabValue {
     data class Number(val value: Int) : SwiftLabValue()
     data class Text(val value: String) : SwiftLabValue()
-    data class Boolean(val value: Boolean) : SwiftLabValue()
+    data class Boolean(val value: kotlin.Boolean) : SwiftLabValue()
     data class ArrayValue(val values: List<SwiftLabValue>) : SwiftLabValue()
 }
 
