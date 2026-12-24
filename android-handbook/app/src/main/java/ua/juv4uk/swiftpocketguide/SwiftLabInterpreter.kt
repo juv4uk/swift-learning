@@ -55,7 +55,7 @@ object SwiftLabInterpreter {
                     val first = collectBlock(source, index)
                     var next = index + first.consumed
                     var second: Block? = null
-                    if (next < source.size && source[next].trim().startsWith("else")) {
+                    if (next < source.size && source[next].trim().removePrefix("}").trim().startsWith("else")) {
                         second = collectBlock(source, next)
                         next += second.consumed
                     }
@@ -157,7 +157,13 @@ object SwiftLabInterpreter {
         val body = mutableListOf<String>()
         var index = start
         do {
-            val current = source[index]
+            // Рядок "} else {" закриває перший блок і відкриває другий.
+            if (index != start && depth == 1 && source[index].trim().removePrefix("}").trim().startsWith("else") &&
+                source[index].trim().startsWith("}")) {
+                depth = 0
+                break
+            }
+            val current = if (index == start) source[index].trim().removePrefix("}") else source[index]
             val opens = current.count { it == '{' }
             val closes = current.count { it == '}' }
             depth += opens - closes
