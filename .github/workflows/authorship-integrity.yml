@@ -43,7 +43,7 @@ jobs:
 
           is_machine_identity() {
             printf '%s\n' "$1" | grep -Eiq \
-              'claude[[:space:]]+(sonnet|opus|haiku)|noreply@anthropic\.com|anthropic\.com|(^|[^[:alnum:]])(chatgpt|openai|codex|copilot|gemini|cursor|junie|jetbrains|windsurf|codeium|devin|aider|cline|roo[ -]?code|open[ -]?code|opencode|sourcegraph|tabnine|amazon[ -]?q|deepseek|qwen|mistral|grok)([^[:alnum:]]|$)|(^|[^[:alnum:]])(wsm|sens|kistochka)[ -]?agent([^[:alnum:]]|$)|agents?@[^[:space:]>]*(\.invalid|\.local|localhost)|<agent@|<bot@|github-actions\[bot\]|dependabot\[bot\]|renovate\[bot\]'
+              '[ -]agent[[:space:]]*<|@[^[:space:]>]*\.invalid|@volnosti\.local|claude[[:space:]]+(sonnet|opus|haiku)|noreply@anthropic\.com|anthropic\.com|(^|[^[:alnum:]])(chatgpt|openai|codex|copilot|gemini|cursor|junie|jetbrains|windsurf|codeium|devin|aider|cline|roo[ -]?code|open[ -]?code|opencode|sourcegraph|tabnine|amazon[ -]?q|deepseek|qwen|mistral|grok)([^[:alnum:]]|$)|(^|[^[:alnum:]])(wsm|sens|kistochka)[ -]?agent([^[:alnum:]]|$)|agents?@[^[:space:]>]*(\.invalid|\.local|localhost)|<agent@|<bot@|github-actions\[bot\]|dependabot\[bot\]|renovate\[bot\]'
           }
 
           failed=0
